@@ -1,0 +1,4 @@
+(lang dune 3.21)
+(name ocaml_server)
+(sections (lib .))
+(files (lib (META dune-package opam)))

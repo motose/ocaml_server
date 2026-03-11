@@ -1,0 +1,5 @@
+lib: [
+  "_build/install/default/lib/ocaml_server/META"
+  "_build/install/default/lib/ocaml_server/dune-package"
+  "_build/install/default/lib/ocaml_server/opam"
+]
